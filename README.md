@@ -46,6 +46,8 @@ Using Python in a virtual environment (`venv`, Python 3.12.10), the workflow aud
 - Exported the processed dataset to `cleaned/netflix_cleaned.csv` (**8,807** rows × **29** columns) with dates formatted as `%Y-%m-%d`.
 - Ran validation checks confirming shape, column names, `'Unknown'` rating count (**7** rows), blank `date_added` count (**10** rows), and **0** blank `primary_country` values.
 
-### 7. Tableau Dashboard 
-- Connect `cleaned/netflix_cleaned.csv` to Tableau.
-- Build charts and an interactive dashboard covering content types, genres, countries, release/addition trends, ratings, and duration/seasons.
+### 7. Tableau Dashboard Development
+- Connected `cleaned/netflix_cleaned.csv` to Tableau and built an interactive dashboard exploring content types, genres, countries, release/addition trends, ratings, and duration/seasons.
+- **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/shared/PD7JWM3QG?:display_count=n&:origin=viz_share_link)
+
+![Netflix Tableau Dashboard](images/netflix_dashboard.png)
