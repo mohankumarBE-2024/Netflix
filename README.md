@@ -50,4 +50,4 @@ Using Python in a virtual environment (`venv`, Python 3.12.10), the workflow aud
 - Connected `cleaned/netflix_cleaned.csv` to Tableau and built an interactive dashboard exploring content types, genres, countries, release/addition trends, ratings, and duration/seasons.
 - **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/shared/PD7JWM3QG?:display_count=n&:origin=viz_share_link)
 
-![Netflix Tableau Dashboard](images/netflix_dashboard.png)
+![Netflix Tableau Dashboard](netflix_dashboard.png)
